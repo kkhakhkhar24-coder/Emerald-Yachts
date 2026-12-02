@@ -1,4 +1,4 @@
-﻿import React from "react";
+import React from "react";
 import { Helmet } from "react-helmet-async";
 import Navbar from "../../../components/Navbar/Navbar";
 
@@ -13,6 +13,8 @@ import LuxuryCruiseComparisonTable from "@/components/ui/LuxuryCruiseComparisonT
 import ProsConsCards from "@/components/ui/ProsConsCards";
 import GenericChecklistCards from "@/components/ui/GenericChecklistCards";
 import ThreeColumnGrid from "@/components/ui/ThreeColumnGrid";
+import CardGrid from "@/components/ui/CardGrid";
+import AuthorityGrid from "@/components/ui/AuthorityGrid";
 import BrandPillarsShowcase from "@/components/ui/BrandPillarsShowcase";
 import ExpertRulesGrid from "@/components/ui/ExpertRulesGrid";
 import BentoGlassmorphismGrid from "@/components/ui/BentoGlassmorphismGrid";
@@ -34,17 +36,21 @@ import introLifestyleImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDr
 import introDiningImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-evening-dining-sophisticated.jpg";
 
 // Daytime Venues Images (Exact Venue Matches)
-import poolHouseVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-pool-house-outdoor-decks.jpg";
-import marinaVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-marina-watersports.jpg";
-import mistralVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-living-room-mistral-lunch.jpg";
+import breakfastVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to Breakfast.jpeg";
+import lunchVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to Lunch.jpeg";
+import poolVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear Around the Pool.jpg";
+import marinaVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to the Marina.jpg";
+import avoiddaytime from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Avoid Daytime Casual at Dinner.jpg";
+
 
 // Shore Excursions & Sea Day Progression Images
-import historicExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/historic-walking-excursion-attire.jpg";
-import beachExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/beach-water-excursion-swimwear.jpg";
-import activeExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/active-nature-excursion-layers.jpg";
+import cityWalkingTourImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/City walking tour.jpeg";
+import beachExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Beach excursion.jpeg";
+import culturalSiteImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Cultural site.jpg";
+import luxuryShoppingImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Luxury shopping.jpg";
 import morningDeckImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/morning-deck-casual-attire.jpg";
 import afternoonPoolImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/afternoon-pool-marina-resortwear.jpeg";
-import sunsetCocktailsImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/sunset-cocktails-yacht-sophisticated.jpg";
+import sunsetCocktailsImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Sea Day Cocktail Hour.jpg";
 import eveningDinnerImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/evening-dinner-indoor-dining-style.jpg";
 
 // Regional Destination Packing Images
@@ -52,7 +58,21 @@ import caribbeanDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDre
 import mediterraneanDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/mediterranean-yacht-packing-chic.jpeg";
 import northernEuropeDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/alaska-northern-europe-layering-guide.jpg";
 import transatlanticDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/transatlantic-crossing-capsule-wardrobe.jpeg";
-import roadmapLayeringImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/caribbean-warm-weather-layering.jpeg";
+import roadmapLayeringImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/The Saks Fifth Avenue Packing Collaboration.jpg";
+
+// 5-Category Packing Strategy & CTA Images
+import resortCasualCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Resort Casual.jpg";
+import poolWatersportsCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Pool & Watersports.jpg";
+import shoreExcursionCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Shore Excursion.jpg";
+import yachtSophisticatedCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Yacht Sophisticated.jpg";
+import oneSpecialLookCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/One Special Look.jpg";
+import planVacationCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Plan Your Ritz-Carlton Yacht Vacation.jpg";
+import readyToSailCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Ready to Sail in Relaxed Luxury.jpg";
+
+// Dress Code Scenarios Images (Unique to Bento Grid)
+import noFormalRequiredImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/what-not-to-pack-formalwear-luxury-yacht.jpg";
+import elegantDressingImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/sunset-cocktails-yacht-sophisticated.jpg";
+import strictnessPolicyImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-living-room-lounge.jpg";
 
 const RitzCarltonYachtCollectionDressCode = () => {
   // 1. Data mapping for PremiumIntro (Section 1: Hero narrative)
@@ -91,7 +111,7 @@ const RitzCarltonYachtCollectionDressCode = () => {
   ];
 
   // 5. Data mapping for Daytime Venues (Section 5: ThreeColumnGrid with Exact Venue Images)
-  const daytimeVenueImages = [poolHouseVenueImg, marinaVenueImg, mistralVenueImg];
+  const daytimeVenueImages = [breakfastVenueImg, lunchVenueImg, poolVenueImg, marinaVenueImg];
   const daytimeVenueCards = pageData.daytimeVenues.venues.map((venue, idx) => ({
     title: venue.name,
     category: venue.tagline,
@@ -127,56 +147,53 @@ const RitzCarltonYachtCollectionDressCode = () => {
     description: rule.explanation,
   }));
 
-  // 8. Data mapping for 7-Night Packing Lists (Section 8: Placeholders for Wardrobe Capsules)
-  const sevenNightPackingItems = [
+  // 8. Data mapping for 7-Night Packing Lists (Section 8: CardGrid without images)
+  const sevenNightPackingCards = [
     {
+      icon: "Sparkles",
       title: pageData.sevenNightPackingLists.women.title,
-      category: "Women's Capsule Wardrobe",
-      image: null,
       description: "A smart, versatile daytime-to-evening capsule wardrobe designed for 7 nights onboard.",
-      features: [
+      bullets: [
         `Daytime: ${pageData.sevenNightPackingLists.women.daytime?.join(", ") || ""}`,
         `Evening: ${pageData.sevenNightPackingLists.women.evening?.join(", ") || ""}`,
         `Shoes: ${pageData.sevenNightPackingLists.women.shoes?.join(", ") || ""}`,
         `Accessories: ${pageData.sevenNightPackingLists.women.accessories?.join(", ") || ""}`,
+        `Capsule Strategy: ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.womenExample?.day || ""} (Day) → ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.womenExample?.evening || ""} (Evening)`,
       ],
-      highlight: `Capsule Strategy: ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.womenExample?.day || ""} (Day) → ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.womenExample?.evening || ""} (Evening)`,
     },
     {
+      icon: "Briefcase",
       title: pageData.sevenNightPackingLists.men.title,
-      category: "Men's Capsule Wardrobe",
-      image: null,
       description: "Effortless resort casual pieces transitioning seamlessly from deck activities to elegant specialty dining.",
-      features: [
+      bullets: [
         `Daytime: ${pageData.sevenNightPackingLists.men.daytime?.join(", ") || ""}`,
         `Evening: ${pageData.sevenNightPackingLists.men.evening?.join(", ") || ""}`,
         `Shoes: ${pageData.sevenNightPackingLists.men.shoes?.join(", ") || ""}`,
         `Accessories: ${pageData.sevenNightPackingLists.men.accessories?.join(", ") || ""}`,
+        `Capsule Strategy: ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.menExample?.day || ""} (Day) → ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.menExample?.evening || ""} (Evening)`,
       ],
-      highlight: `Capsule Strategy: ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.menExample?.day || ""} (Day) → ${pageData.sevenNightPackingLists.capsuleDoubleDuty?.menExample?.evening || ""} (Evening)`,
     },
     {
+      icon: "Ban",
       title: pageData.sevenNightPackingLists.whatNotToPack.title,
-      category: "Leave Formalwear at Home",
-      image: null,
       description: "Avoid overpacking formalwear and unnecessary heavy attire on your voyage.",
-      features: (pageData.sevenNightPackingLists.whatNotToPack.items || []).map(
-        (item) => `Leave Behind: ${item}`
-      ),
-      highlight: pageData.sevenNightPackingLists.whatNotToPack.takeaway,
+      bullets: [
+        ...(pageData.sevenNightPackingLists.whatNotToPack.items || []).map(
+          (item) => `Leave Behind: ${item}`
+        ),
+        pageData.sevenNightPackingLists.whatNotToPack.takeaway,
+      ],
     },
   ];
 
-  // 9. Data mapping for Shoes Guide (Section 9: Placeholders for Shoe Categories)
+  // 9. Data mapping for Shoes Guide (Section 9: AuthorityGrid without images)
   const shoesCards = pageData.shoesGuide.recommendations.map((shoe) => ({
-    title: `${shoe.number}. ${shoe.type}`,
-    category: "Footwear Requirement",
+    title: shoe.type,
     description: shoe.purpose,
-    image: null,
   }));
 
   // 10. Data mapping for Shore Excursions (Section 10: ThreeColumnGrid)
-  const shoreExcursionImages = [historicExcursionImg, beachExcursionImg, activeExcursionImg];
+  const shoreExcursionImages = [cityWalkingTourImg, beachExcursionImg, culturalSiteImg, luxuryShoppingImg];
   const shoreExcursionCards = pageData.shoreExcursionsAndSeaDays.shore.map((sh, idx) => ({
     title: sh.activity,
     category: "Shore Excursion Style",
@@ -198,22 +215,22 @@ const RitzCarltonYachtCollectionDressCode = () => {
     {
       title: pageData.dressCodeScenarios.scenarios[0].subtitle,
       description: pageData.dressCodeScenarios.scenarios[0].description,
-      image: sunsetCocktailsImg,
+      image: noFormalRequiredImg,
     },
     {
       title: pageData.dressCodeScenarios.scenarios[1].subtitle,
       description: pageData.dressCodeScenarios.scenarios[1].description,
-      image: introDiningImg,
+      image: elegantDressingImg,
     },
     {
       title: pageData.dressCodeScenarios.scenarios[2].subtitle,
       description: pageData.dressCodeScenarios.scenarios[2].description,
-      image: null,
+      image: avoiddaytime,
     },
     {
       title: "The Strictness Policy",
       description: pageData.expertPackingFramework.strictnessAndFleet.isStrict,
-      image: introLifestyleImg,
+      image: strictnessPolicyImg,
     },
   ];
 
@@ -246,12 +263,19 @@ const RitzCarltonYachtCollectionDressCode = () => {
     image: destinationImages[idx % destinationImages.length],
   }));
 
-  // 15. Data mapping for 5-Category Packing Strategy (Section 15: Placeholders for Strategy Steps)
-  const roadmapSteps = pageData.expertPackingFramework.categories.map((cat) => ({
+  // 15. Data mapping for 5-Category Packing Strategy (Section 15: Strategy Steps)
+  const roadmapCategoryImages = [
+    resortCasualCategoryImg,
+    poolWatersportsCategoryImg,
+    shoreExcursionCategoryImg,
+    yachtSophisticatedCategoryImg,
+    oneSpecialLookCategoryImg,
+  ];
+  const roadmapSteps = pageData.expertPackingFramework.categories.map((cat, idx) => ({
     timeframe: `Category 0${cat.number}`,
     title: cat.title,
     description: cat.description,
-    image: null,
+    image: roadmapCategoryImages[idx % roadmapCategoryImages.length],
   }));
 
   // 16. Data mapping for Interactive Packing Checklist (Section 16: InteractivePackingChecklist)
@@ -415,15 +439,17 @@ const RitzCarltonYachtCollectionDressCode = () => {
         rules={dinnerExpertRules}
       />
 
-      {/* 12. 7-Night Packing Lists & Double Duty Capsule (ThreeColumnGrid with Placeholders) */}
-      <ThreeColumnGrid
+      {/* 12. 7-Night Packing Lists & Double Duty Capsule (CardGrid without images) */}
+      <CardGrid
         title={pageData.sevenNightPackingLists.title}
         subtitle={pageData.sevenNightPackingLists.subtitle}
-        items={sevenNightPackingItems}
+        cards={sevenNightPackingCards}
+        columns={3}
+        stagger={false}
       />
 
-      {/* 13. What Shoes Should You Pack? (ThreeColumnGrid with Placeholders) */}
-      <ThreeColumnGrid
+      {/* 13. What Shoes Should You Pack? (AuthorityGrid without images) */}
+      <AuthorityGrid
         title={pageData.shoesGuide.title}
         subtitle={pageData.shoesGuide.subtitle}
         items={shoesCards}
@@ -487,6 +513,7 @@ const RitzCarltonYachtCollectionDressCode = () => {
           description="Speak with our certified luxury yacht specialists to get personalized itinerary recommendations, stateroom placement, and packing advice."
           buttonText="Request Complimentary Consultation"
           buttonLink="/contact"
+          image={planVacationCtaImg}
           theme="dark"
         />
       </div>
@@ -557,6 +584,7 @@ const RitzCarltonYachtCollectionDressCode = () => {
           description="Connect with Trips & Ships Luxury Travel to secure locked-in rates, exclusive Virtuoso amenities, and expert planning support."
           buttonText="Contact a Yacht Specialist"
           buttonLink="/contact"
+          image={readyToSailCtaImg}
           theme="dark"
         />
       </div>
