@@ -36,21 +36,21 @@ import introLifestyleImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDr
 import introDiningImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-evening-dining-sophisticated.jpg";
 
 // Daytime Venues Images (Exact Venue Matches)
-import breakfastVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to Breakfast.jpeg";
-import lunchVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to Lunch.jpeg";
-import poolVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear Around the Pool.jpg";
-import marinaVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/What Should You Wear to the Marina.jpg";
-import avoiddaytime from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Avoid Daytime Casual at Dinner.jpg";
+import breakfastVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-breakfast-dress-code-attire.jpeg";
+import lunchVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-lunch-dress-code-casual.jpeg";
+import poolVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-poolside-swimwear-coverup.jpg";
+import marinaVenueImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-marina-watersports-attire.jpg";
+import avoiddaytime from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-avoid-daytime-casual-dinner.jpg";
 
 
 // Shore Excursions & Sea Day Progression Images
-import cityWalkingTourImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/City walking tour.jpeg";
-import beachExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Beach excursion.jpeg";
-import culturalSiteImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Cultural site.jpg";
-import luxuryShoppingImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Luxury shopping.jpg";
+import cityWalkingTourImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-city-walking-tour-excursion-attire.jpeg";
+import beachExcursionImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-beach-excursion-swimwear-resort.jpeg";
+import culturalSiteImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-cultural-site-excursion-attire.jpg";
+import luxuryShoppingImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-luxury-shopping-resort-outfit.jpg";
 import morningDeckImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/morning-deck-casual-attire.jpg";
 import afternoonPoolImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/afternoon-pool-marina-resortwear.jpeg";
-import sunsetCocktailsImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Sea Day Cocktail Hour.jpg";
+import sunsetCocktailsImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-sea-day-cocktail-hour-attire.jpg";
 import eveningDinnerImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/evening-dinner-indoor-dining-style.jpg";
 
 // Regional Destination Packing Images
@@ -58,16 +58,16 @@ import caribbeanDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDre
 import mediterraneanDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/mediterranean-yacht-packing-chic.jpeg";
 import northernEuropeDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/alaska-northern-europe-layering-guide.jpg";
 import transatlanticDestImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/transatlantic-crossing-capsule-wardrobe.jpeg";
-import roadmapLayeringImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/The Saks Fifth Avenue Packing Collaboration.jpg";
+import roadmapLayeringImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-saks-fifth-avenue-packing-style.jpg";
 
 // 5-Category Packing Strategy & CTA Images
-import resortCasualCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Resort Casual.jpg";
-import poolWatersportsCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Pool & Watersports.jpg";
-import shoreExcursionCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Shore Excursion.jpg";
-import yachtSophisticatedCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Yacht Sophisticated.jpg";
-import oneSpecialLookCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/One Special Look.jpg";
-import planVacationCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Plan Your Ritz-Carlton Yacht Vacation.jpg";
-import readyToSailCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/Ready to Sail in Relaxed Luxury.jpg";
+import resortCasualCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-packing-resort-casual-category.jpg";
+import poolWatersportsCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-packing-pool-watersports-category.jpg";
+import shoreExcursionCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-packing-shore-excursion-category.jpg";
+import yachtSophisticatedCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-packing-yacht-sophisticated-category.jpg";
+import oneSpecialLookCategoryImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-packing-one-special-look-category.jpg";
+import planVacationCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/plan-your-ritz-carlton-yacht-vacation-cta.jpg";
+import readyToSailCtaImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/ritz-carlton-yacht-ready-to-sail-relaxed-luxury-cta.jpg";
 
 // Dress Code Scenarios Images (Unique to Bento Grid)
 import noFormalRequiredImg from "@/assets/RitzCartlon/RitzCarltonYachtCollectionDressCode/what-not-to-pack-formalwear-luxury-yacht.jpg";
