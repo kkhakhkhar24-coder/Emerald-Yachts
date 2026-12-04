@@ -1,0 +1,304 @@
+{
+  "seo": {
+    "title": "Princess Captain's Circle: Loyalty Levels and Benefits Explained",
+    "metaTitle": "Princess Captain's Circle: Loyalty Levels and Benefits Explained",
+    "metaDescription": "Explore Princess Captain's Circle loyalty levels (Gold, Ruby, Platinum and Elite), cruise credits vs. cruise days, perks, discounts and booking tips.",
+    "keywords": "Princess Captain's Circle, Princess loyalty program, Princess Gold Ruby Platinum Elite, Princess cruise credits, Princess cruise days",
+    "canonicalUrl": "https://www.tripsandships.com/princess-cruises/captains-circle",
+    "ogTitle": "Princess Captain's Circle: Loyalty Levels and Benefits Explained",
+    "ogDescription": "Explore Princess Captain's Circle loyalty levels (Gold, Ruby, Platinum and Elite), cruise credits vs. cruise days, perks, discounts and booking tips."
+  },
+  "hero": {
+    "badge": "Princess Cruises · Captain's Circle Loyalty Guide",
+    "title": "Princess Captain’s Circle",
+    "subtitle": "Loyalty Levels and Benefits Explained",
+    "primaryCtaText": "Compare Loyalty Levels",
+    "primaryCtaLink": "#loyalty-levels",
+    "secondaryCtaText": "Contact Cruise Specialist",
+    "secondaryCtaLink": "/contact",
+    "watermarkText": "CAPTAIN'S CIRCLE"
+  },
+  "introSection": {
+    "heading": "Rewards for Returning Princess Guests",
+    "p1": "For travelers who return to Princess Cruises, the Captain’s Circle loyalty program offers a way to enjoy additional benefits with each completed voyage. Members progress through four levels—Gold, Ruby, Platinum and Elite—based on the number of cruises they complete or the total number of days they spend sailing with Princess.",
+    "p2": "Benefits range from member-only events and early access to new itineraries to Wi-Fi discounts, priority services, complimentary laundry and other onboard privileges at higher membership levels.",
+    "p3": "Whether you are planning your first Princess cruise or have already sailed several times, understanding how Captain’s Circle works can help you make the most of your loyalty status.",
+    "p4": "This guide explains the membership levels, qualification requirements, benefits, cruise credits and practical details to know before your next sailing."
+  },
+  "whatIsCaptainsCircle": {
+    "title": "What Is Princess Captain’s Circle?",
+    "subtitle": "Membership is automatically established after your first completed Princess cruise and rewards continued sailing through cruise credits or cruise days—whichever threshold you reach first.",
+    "features": [
+      {
+        "title": "Gold (Entry Level)",
+        "description": "Automatic entry-level membership established after your first completed Princess cruise."
+      },
+      {
+        "title": "Ruby (3 Cruises or 30 Days)",
+        "description": "Earned after three completed cruises or 30 accumulated cruise days."
+      },
+      {
+        "title": "Platinum (5 Cruises or 50 Days)",
+        "description": "Earned after five completed cruises or 50 cruise days—adding MedallionNet Wi-Fi discounts and dining access."
+      },
+      {
+        "title": "Elite (15 Cruises or 150 Days)",
+        "description": "Highest loyalty level earned after 15 completed cruises or 150 cruise days—unlocking complimentary laundry, minibar setup and priority services."
+      },
+      {
+        "title": "Separate From Fare Packages",
+        "description": "Captain’s Circle membership is separate from Princess Plus or Princess Premier, which depend on your booking and package selection rather than your loyalty tier."
+      }
+    ]
+  },
+  "membershipLevels": {
+    "title": "Princess Captain’s Circle Membership Levels",
+    "categories": [
+      {
+        "name": "Gold Membership",
+        "highlights": [
+          "How to qualify: Complete your first Princess cruise.",
+          "Benefits: Captain’s Circle Launch Savings, early access to new itineraries, preferential pricing offers, members-only onboard events, access to a Circle Host on board, Circle Center Online and Circle Savings Account.",
+          "Introduces guests to the loyalty program and gives returning travelers access to member offers and selected experiences."
+        ]
+      },
+      {
+        "name": "Ruby Membership",
+        "highlights": [
+          "How to qualify: Complete three Princess cruises, or accumulate 30 cruise days.",
+          "Benefits include all Gold benefits, plus exclusive shoreside access to the Captain’s Circle Help Desk phone line and additional loyalty-program support.",
+          "Published Captain’s Circle information also describes a Princess Platinum Vacation Protection upgrade for eligible Ruby members (subject to plan, residence and booking terms)."
+        ]
+      },
+      {
+        "name": "Platinum Membership",
+        "highlights": [
+          "How to qualify: Complete five Princess cruises, or accumulate 50 cruise days.",
+          "Benefits include all Gold and Ruby benefits, plus 50% off a MedallionNet package, early access to dining reservations, 10% off Lotus Spa treatments, 10% discount in the Photo Gallery, access to the Platinum and Elite Lounge, and complimentary Destination Collection (subject to terms)."
+        ]
+      },
+      {
+        "name": "Elite Membership",
+        "highlights": [
+          "How to qualify: Complete 15 Princess cruises, or accumulate 150 cruise days.",
+          "Benefits include all Gold, Ruby and Platinum benefits, plus 10% discount in The Shops of Princess, 10% off eligible shore excursions, priority ship-to-shore water shuttle embarkation, complimentary Grapevine Wine Tasting Event, complimentary minibar setup, deluxe canapé selection on formal nights, complimentary afternoon tea in the stateroom, priority disembarkation, and complimentary laundry services and shoe polishing."
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Captain’s Circle Levels Compared",
+      "headers": ["Membership", "Qualification", "Key Additional Benefits"],
+      "rows": [
+        ["Gold", "First completed cruise", "Launch savings, member events and Circle Host"],
+        ["Ruby", "3 cruises or 30 cruise days", "Captain’s Circle shoreside help desk"],
+        ["Platinum", "5 cruises or 50 cruise days", "50% MedallionNet discount, dining access and selected discounts"],
+        ["Elite", "15 cruises or 150 cruise days", "Laundry, minibar setup, shore excursion discount and priority services"]
+      ]
+    },
+    "note": "Each higher tier includes the benefits of the previous levels, subject to the program's applicable terms, exclusions, limits and availability conditions."
+  },
+  "creditsVsDays": {
+    "title": "How Do You Earn Captain’s Circle Cruise Credits and Cruise Days?",
+    "subtitle": "Princess awards status when either threshold is reached—check both totals when planning your next sailing.",
+    "includedTitle": "Cruise Credits (Per Completed Sailing)",
+    "extrasTitle": "Cruise Days (Per Day Sailed)",
+    "included": [
+      {
+        "title": "Standard 1 Cruise Credit",
+        "description": "A completed Princess cruise generally earns one cruise credit."
+      },
+      {
+        "title": "Full-Suite Double Credit",
+        "description": "Guests who book and sail in a full suite may receive two cruise credits instead of one (a mini-suite is not the same as a full suite)."
+      },
+      {
+        "title": "Solo Exclusive-Occupancy Double Credit",
+        "description": "Guests who sail alone and pay the applicable exclusive-occupancy fare may receive two cruise credits instead of one."
+      },
+      {
+        "title": "Best For Shorter Multi-Voyage Travel",
+        "description": "Works well if you take several shorter cruises or qualify for double credits on eligible full-suite or solo-fare bookings."
+      }
+    ],
+    "extras": [
+      {
+        "title": "1 Cruise Day Per Night Sailed",
+        "description": "Based on the number of days spent sailing with Princess—a seven-day cruise generally contributes seven cruise days."
+      },
+      {
+        "title": "Faster Progress on Longer Voyages",
+        "description": "Longer voyages help guests progress through the levels even with relatively few separate cruises."
+      },
+      {
+        "title": "Cruise Days Are Never Doubled",
+        "description": "Extra credits for suites or solo occupancy apply only to cruise credits, not cruise days—a 7-day voyage still contributes 7 cruise days."
+      },
+      {
+        "title": "Best For Extended & World Cruises",
+        "description": "Works well if you regularly book longer itineraries, extended voyages or World Cruises."
+      }
+    ]
+  },
+  "programDetails": {
+    "title": "Key Program Rules & Account Management",
+    "intro": "Understanding how credits, tier upgrades, account tracking and family eligibility work ensures you receive every benefit you have earned.",
+    "items": [
+      {
+        "title": "Do Full Suites and Solo Travelers Earn Extra Cruise Credits?",
+        "paragraphs": [
+          "Yes. Princess provides two cruise credits for qualifying full-suite bookings and eligible solo guests paying the exclusive-occupancy fare, rather than the standard one credit.",
+          "The additional credit applies only to cruise credits—not cruise days. Do not assume every upgraded cabin, mini-suite or solo booking automatically qualifies; confirm the fare and category before booking."
+        ]
+      },
+      {
+        "title": "When Do You Receive Your New Membership Level?",
+        "paragraphs": [
+          "Reaching a new threshold during a voyage does not necessarily mean the new tier's benefits begin immediately on that same sailing.",
+          "Members become eligible for the higher level on the next cruise after completing the required cruises or cruise days. Allow time for cruise history to update and verify your account before departure."
+        ]
+      },
+      {
+        "title": "How Can You Check Your Captain’s Circle Status?",
+        "paragraphs": [
+          "Visit the official Princess Cruises website, sign in to your Princess account, open the Captain’s Circle or loyalty section, and review your current tier, sailing history, cruise credits and cruise days.",
+          "If a completed sailing is missing or totals look incorrect, contact Princess directly or ask your travel advisor to investigate—keep booking confirmations and completed cruise documentation handy."
+        ]
+      },
+      {
+        "title": "Are Children and Teenagers Eligible for Captain’s Circle?",
+        "paragraphs": [
+          "Yes. Younger guests become Captain’s Circle members after completing their first cruise and can progress through the loyalty levels as they sail.",
+          "The same general program structure applies, though individual benefits may be subject to age, booking, availability and program conditions."
+        ]
+      }
+    ]
+  },
+  "worthIt": {
+    "title": "Is Princess Captain’s Circle Worth It?",
+    "prosTitle": "When the Program Offers the Most Value",
+    "consTitle": "What to Keep in Mind",
+    "bestFor": [
+      "You prefer Princess Cruises for multiple holidays and repeat sailings.",
+      "You regularly book longer itineraries or extended voyages where laundry and Elite benefits are useful.",
+      "You enjoy using onboard Wi-Fi (50% MedallionNet discount at Platinum+) and early dining reservations.",
+      "You visit Lotus Spa, the Photo Gallery or onboard shops where 10% tier discounts apply.",
+      "You value priority embarkation/disembarkation and added onboard conveniences."
+    ],
+    "notBestFor": [
+      "Treat Captain’s Circle as an added loyalty benefit rather than the sole reason to choose a cruise.",
+      "Some discounts apply only to eligible purchases, and complimentary services may have limits or availability conditions.",
+      "A higher tier does not automatically mean every onboard expense is included.",
+      "Always compare the overall cruise experience, itinerary, ship, cabin and fare before booking."
+    ],
+    "bottomNote": "Membership is automatic and free after your first completed Princess cruise—no separate loyalty-program purchase is required."
+  },
+  "vsPackages": {
+    "table": {
+      "title": "Captain’s Circle vs. Princess Plus and Princess Premier",
+      "headers": ["Feature", "Captain’s Circle", "Princess Plus / Premier"],
+      "rows": [
+        ["Main purpose", "Rewards repeat sailing", "Adds selected onboard inclusions"],
+        ["Qualification", "Completed cruises or cruise days", "Purchased or included with an eligible booking"],
+        ["Membership levels", "Gold, Ruby, Platinum, Elite", "Plus and Premier"],
+        ["Benefits", "Loyalty offers, discounts and privileges", "Selected drinks, Wi-Fi, dining and other package benefits"],
+        ["Progression", "Based on sailing history", "No loyalty-level progression"]
+      ]
+    },
+    "note": "A guest can hold a Captain’s Circle membership level and also purchase Princess Plus or Princess Premier—the programs complement each other rather than replacing one another."
+  },
+  "maximizeSteps": {
+    "title": "How to Make the Most of Your Captain’s Circle Membership",
+    "subtitle": "SIX PRACTICAL STEPS FOR RETURNING PRINCESS GUESTS",
+    "steps": [
+      {
+        "title": "Check Your Cruise History",
+        "description": "Verify that all completed voyages and accumulated cruise days are accurately recorded in your account."
+      },
+      {
+        "title": "Review Both Qualification Methods",
+        "description": "Track both cruise credits and cruise days—you advance whichever threshold you reach first."
+      },
+      {
+        "title": "Look for Member Booking Offers",
+        "description": "Review Captain’s Circle launch savings and preferential pricing when new itineraries are released."
+      },
+      {
+        "title": "Use Eligible Tier Benefits",
+        "description": "Check Wi-Fi discounts, dining access and priority services before making onboard purchases or reservations."
+      },
+      {
+        "title": "Confirm Exclusions",
+        "description": "Verify whether a particular discount or complimentary benefit applies to your ship, sailing and booking."
+      },
+      {
+        "title": "Plan Longer Voyages Carefully",
+        "description": "Extended sailings build cruise days quickly and make Elite laundry and priority benefits especially useful."
+      }
+    ]
+  },
+  "angelaBio": {
+    "name": "Angela Hughes",
+    "title": "CEO & Luxury Travel Advisor | 40+ Years Experience | 121+ Countries",
+    "bio": "Angela Hughes and the Trips & Ships team bring extensive luxury travel experience to cruise planning, helping travelers compare Princess ships, itineraries, accommodation and loyalty-program details that shape the overall experience.",
+    "quote": "Whether you are working toward Platinum or maximizing Elite privileges, the right itinerary and stateroom always come first—and we help align both with your Captain's Circle perks.",
+    "quoteSubtitle": "Angela Hughes, CEO of Trips & Ships Luxury Travel",
+    "ctaText": "Plan Your Next Princess Cruise",
+    "ctaLink": "/contact"
+  },
+  "faqs": [
+    {
+      "question": "What are the four Princess Captain’s Circle levels?",
+      "answer": "The four levels are Gold, Ruby, Platinum and Elite. Gold follows the first completed cruise, Ruby requires three cruises or 30 cruise days, Platinum requires five cruises or 50 cruise days, and Elite requires 15 cruises or 150 cruise days."
+    },
+    {
+      "question": "Is Princess Captain’s Circle membership free?",
+      "answer": "Membership is automatically established after a guest completes their first Princess cruise. There is no separate loyalty-program membership purchase required."
+    },
+    {
+      "question": "Do Princess Captain’s Circle cruise credits expire?",
+      "answer": "Check the current Captain’s Circle program terms for the applicable treatment of cruise history and account records. Keep your completed sailing details and contact Princess if a voyage is missing from your account."
+    },
+    {
+      "question": "Can I reach Platinum through cruise days instead of cruises?",
+      "answer": "Yes. Platinum qualification is reached after five completed cruises or 50 cruise days, whichever threshold is achieved first."
+    },
+    {
+      "question": "How many cruise credits do I earn on a Princess cruise?",
+      "answer": "A qualifying completed cruise generally earns one cruise credit. Certain full-suite bookings and eligible solo bookings paying the exclusive-occupancy fare may earn two credits instead."
+    },
+    {
+      "question": "Do mini-suites qualify for double cruise credits?",
+      "answer": "A mini-suite should not be assumed to qualify as a full suite. Confirm the exact stateroom classification and current program rules before booking if additional cruise credits are important to you."
+    },
+    {
+      "question": "Do solo travelers earn extra Captain’s Circle credits?",
+      "answer": "Eligible solo guests who pay the applicable exclusive-occupancy fare may receive two cruise credits for a completed voyage. The number of cruise days is not doubled."
+    },
+    {
+      "question": "Do children receive Captain’s Circle membership?",
+      "answer": "Yes. Children and teenagers can become Captain’s Circle members after completing their first Princess cruise and can progress through the program as they sail."
+    },
+    {
+      "question": "Does Platinum status include free Wi-Fi?",
+      "answer": "Platinum members receive a 50% discount on a MedallionNet package under the published loyalty benefits. This is a discount, not a general promise of complimentary Wi-Fi."
+    },
+    {
+      "question": "What extra benefits does Elite membership provide?",
+      "answer": "Elite benefits include selected discounts, priority water shuttle embarkation and disembarkation, a complimentary minibar setup, a wine tasting event, formal-night canapés, afternoon tea and complimentary laundry and shoe polishing, subject to program terms."
+    },
+    {
+      "question": "Can I use Captain’s Circle benefits with Princess Plus or Princess Premier?",
+      "answer": "Yes. Captain’s Circle is a loyalty program, while Plus and Premier are fare packages. Eligible loyalty benefits and package inclusions may be used together, subject to their respective terms."
+    },
+    {
+      "question": "Where can I check my Captain’s Circle membership level?",
+      "answer": "Sign in to your Princess Cruises account and review the Captain’s Circle or loyalty section. Contact Princess if your cruise history or membership level appears incorrect."
+    }
+  ],
+  "finalCta": {
+    "title": "Plan Your Next Princess Cruise With Trips & Ships",
+    "description": "Contact Trips & Ships to discuss your next Princess itinerary, stateroom options and how to pair your Captain's Circle status with current offers.",
+    "buttonText": "Contact Trips & Ships",
+    "buttonLink": "/contact"
+  }
+}

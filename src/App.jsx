@@ -266,6 +266,11 @@ import PrincessCruisesVsHollandAmerica from "./pages/PrincessCruises/PrincessCru
 import PrincessCruisesVsRoyalCaribbean from "./pages/PrincessCruises/PrincessCruisesVsRoyalCaribbean/PrincessCruisesVsRoyalCaribbean";
 import PrincessCruisesFamilies from "./pages/PrincessCruises/PrincessCruisesFamilies/PrincessCruisesFamilies";
 import PrincessCruisesAccessibility from "./pages/PrincessCruises/PrincessCruisesAccessibility/PrincessCruisesAccessibility";
+import PrincessCruisesSoloTravelers from "./pages/PrincessCruises/PrincessCruisesSoloTravelers/PrincessCruisesSoloTravelers";
+import PrincessCruisesMediterranean from "./pages/PrincessCruises/PrincessCruisesMediterranean/PrincessCruisesMediterranean";
+import PrincessCruisesCaribbean from "./pages/PrincessCruises/PrincessCruisesCaribbean/PrincessCruisesCaribbean";
+import PrincessCruisesWorldCruises from "./pages/PrincessCruises/PrincessCruisesWorldCruises/PrincessCruisesWorldCruises";
+import PrincessCruisesCaptainsCircle from "./pages/PrincessCruises/PrincessCruisesCaptainsCircle/PrincessCruisesCaptainsCircle";
 function App() {
   return (
     <HelmetProvider>
@@ -1289,6 +1294,11 @@ function App() {
           <Route path="/princess-cruises/princess-vs-royal-caribbean" element={<PrincessCruisesVsRoyalCaribbean />} />
           <Route path="/princess-cruises/families" element={<PrincessCruisesFamilies />} />
           <Route path="/princess-cruises/accessibility" element={<PrincessCruisesAccessibility />} />
+          <Route path="/princess-cruises/solo-travelers" element={<PrincessCruisesSoloTravelers />} />
+          <Route path="/princess-cruises/mediterranean" element={<PrincessCruisesMediterranean />} />
+          <Route path="/princess-cruises/caribbean" element={<PrincessCruisesCaribbean />} />
+          <Route path="/princess-cruises/world-cruises" element={<PrincessCruisesWorldCruises />} />
+          <Route path="/princess-cruises/captains-circle" element={<PrincessCruisesCaptainsCircle />} />
         </Routes>
       </BrowserRouter>
     </HelmetProvider>

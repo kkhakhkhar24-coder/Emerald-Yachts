@@ -1,0 +1,487 @@
+{
+  "seo": {
+    "title": "Princess Mediterranean Cruises: Routes and Ports Guide",
+    "metaTitle": "Princess Mediterranean Cruises: Routes and Ports Guide",
+    "metaDescription": "Explore Princess Mediterranean cruises, including Western and Eastern routes, popular ports, departure cities, best travel months and planning tips.",
+    "keywords": "Princess Mediterranean cruises, Princess Cruises Mediterranean itineraries, Western Mediterranean Princess, Eastern Mediterranean Princess, Princess Greek Isles, Barcelona Rome Athens cruises",
+    "canonicalUrl": "https://www.tripsandships.com/princess-cruises/mediterranean",
+    "ogTitle": "Princess Mediterranean Cruises: Routes and Ports Guide",
+    "ogDescription": "Explore Princess Mediterranean cruises, including Western and Eastern routes, popular ports, departure cities, best travel months and planning tips."
+  },
+  "hero": {
+    "badge": "Princess Cruises · Mediterranean Guide",
+    "title": "Princess Mediterranean Cruises",
+    "subtitle": "Itineraries, Ports and Planning Tips",
+    "primaryCtaText": "Explore Mediterranean Routes",
+    "primaryCtaLink": "#mediterranean-routes",
+    "secondaryCtaText": "Contact Cruise Specialist",
+    "secondaryCtaLink": "/contact",
+    "watermarkText": "MEDITERRANEAN"
+  },
+  "introSection": {
+    "heading": "Discover Europe's Coastlines on One Voyage",
+    "p1": "A Mediterranean cruise with Princess Cruises brings together some of Europe's most celebrated destinations in one journey. From the historic streets of Rome and Barcelona to the Greek islands, the Adriatic coastline and the cultural treasures of Turkey, each port offers a different perspective on the region.",
+    "p2": "Princess Mediterranean itineraries range from shorter regional voyages to longer journeys connecting several countries. You can explore ancient landmarks, discover coastal villages, enjoy local cuisine and experience some of Europe's most memorable cities without changing hotels every few days.",
+    "p3": "The key to choosing the right voyage is understanding the difference between Western and Eastern Mediterranean itineraries, selecting convenient departure ports and allowing enough time to explore destinations beyond the cruise terminal.",
+    "p4": "This guide covers Princess Mediterranean cruise routes, popular ports, seasonal planning, shore excursions, ships and practical advice for choosing your voyage."
+  },
+  "whyChooseMed": {
+    "title": "Why Choose a Princess Mediterranean Cruise?",
+    "subtitle": "Unpack once and travel between Europe's historic cities, islands and coastal towns with onboard dining, entertainment and familiar comforts at sea.",
+    "features": [
+      {
+        "title": "History and Architecture",
+        "description": "Explore Rome's ancient monuments, Athens' Acropolis and the historic centers of Dubrovnik and Istanbul."
+      },
+      {
+        "title": "Greek Islands",
+        "description": "Discover Santorini's dramatic caldera, Mykonos' waterfront and the cultural character of Corfu."
+      },
+      {
+        "title": "Italian Culture",
+        "description": "Visit Florence, Pisa, Naples, Sicily and the Amalfi Coast."
+      },
+      {
+        "title": "Spanish Cities & French Coastlines",
+        "description": "Experience Barcelona's architecture, food and lively neighborhoods, plus Marseille and the landscapes of Provence."
+      },
+      {
+        "title": "Adriatic Scenery",
+        "description": "Discover Montenegro and Croatia's historic coastal towns."
+      },
+      {
+        "title": "Regional Cuisine",
+        "description": "Enjoy Italian pasta, Greek specialties, Mediterranean seafood and local culinary traditions—ideal for couples, families, multigenerational travelers and culture enthusiasts."
+      }
+    ]
+  },
+  "westernVsEastern": {
+    "title": "Western vs. Eastern Mediterranean: Which Itinerary Should You Choose?",
+    "prosTitle": "Western Mediterranean (Spain, France, Italy)",
+    "consTitle": "Eastern Mediterranean (Greece, Turkey, Adriatic)",
+    "bestFor": [
+      "Popular ports: Barcelona (Spain), Marseille (France), Genoa, Livorno (Florence/Pisa), Civitavecchia (Rome), Naples (Pompeii/Capri), Palma de Mallorca.",
+      "Appeals to travelers interested in Renaissance art, architecture, historic cities, Italian cuisine and coastal scenery.",
+      "Choose if you want more time exploring Italy's historic cities and Barcelona's architecture and food culture.",
+      "Access to Florence, Pisa and Rome, plus French coastal experiences and Provence.",
+      "Combines iconic European cities with relaxed seaside destinations."
+    ],
+    "notBestFor": [
+      "Popular ports: Athens (Piraeus), Santorini, Mykonos, Corfu, Kusadasi (Ephesus), Istanbul, Kotor (Montenegro), Dubrovnik (Croatia).",
+      "Attractive for travelers interested in ancient civilizations, island scenery, archaeological sites and historic coastal towns.",
+      "Choose if you want more time exploring the Greek islands and ancient sites such as the Acropolis and Ephesus.",
+      "Beautiful island scenery, coastal villages and Adriatic history and architecture.",
+      "A rich combination of Greek, Turkish and Balkan cultures (longer voyages can combine both regions)."
+    ],
+    "bottomNote": "Some longer Princess voyages combine both Western and Eastern Mediterranean regions—ideal if you have more time and want a broader Mediterranean experience.",
+    "comparisonTable": {
+      "title": "Western vs. Eastern Mediterranean Comparison",
+      "headers": ["Consideration", "Western Mediterranean", "Eastern Mediterranean"],
+      "rows": [
+        ["Main regions", "Spain, France, Italy", "Greece, Turkey, Adriatic"],
+        ["Popular ports", "Barcelona, Marseille, Livorno, Rome, Naples", "Athens, Santorini, Mykonos, Kusadasi, Kotor"],
+        ["Main attractions", "Renaissance art, Roman history, architecture", "Ancient Greek sites, islands, archaeological landmarks"],
+        ["Food experiences", "Italian, Spanish and French cuisine", "Greek, Turkish and regional Balkan cuisine"],
+        ["Scenery", "Historic cities, coastal villages and Mediterranean beaches", "Greek islands, dramatic coastlines and Adriatic towns"],
+        ["Best suited to", "Art, food, history and iconic European cities", "Ancient history, island exploration and cultural variety"]
+      ]
+    }
+  },
+  "departurePorts": {
+    "title": "Popular Princess Mediterranean Departure Ports",
+    "intro": "Your departure city influences flight arrangements, pre-cruise sightseeing and the time needed before embarkation. Princess features Mediterranean departures from Barcelona, Rome, Athens and Trieste depending on the ship and sailing date.",
+    "items": [
+      {
+        "title": "Barcelona, Spain",
+        "paragraphs": [
+          "One of the most recognizable Mediterranean cruise gateways, ideal for Western Mediterranean itineraries connecting Spain, France and Italy.",
+          "Explore Sagrada Família, Park Güell, The Gothic Quarter, Casa Batlló, La Rambla, and the waterfront and food markets.",
+          "Planning advice: Arrive at least one day before embarkation to explore the city and reduce the risk of a delayed international flight affecting your departure."
+        ]
+      },
+      {
+        "title": "Rome (Civitavecchia), Italy",
+        "paragraphs": [
+          "Civitavecchia is the cruise port serving Rome (~80 km from the city center). An excellent starting point for itineraries connecting Italy with Greece, Turkey and the Adriatic.",
+          "Popular attractions: Colosseum, Roman Forum, Vatican Museums, St. Peter's Basilica, Trevi Fountain, and Pantheon.",
+          "Planning advice: Do not confuse Rome with Civitavecchia when arranging transfers—allow sufficient time for the journey between the city and port."
+        ]
+      },
+      {
+        "title": "Athens (Piraeus), Greece",
+        "paragraphs": [
+          "Piraeus is the main cruise port serving Athens, convenient for Eastern Mediterranean itineraries featuring the Greek islands and Adriatic destinations.",
+          "Visit the Acropolis and Parthenon, Acropolis Museum, Plaka, Temple of Olympian Zeus, Ancient Agora, and local restaurants.",
+          "Planning advice: Arrive early enough to explore Athens rather than treating the city only as an embarkation point."
+        ]
+      },
+      {
+        "title": "Trieste, Italy",
+        "paragraphs": [
+          "Combines Italian, Central European and Adriatic influences, relevant to travelers planning a wider northern Adriatic or Venice-area journey.",
+          "Explore Piazza Unità d'Italia, Miramare Castle, Trieste's waterfront, historic cafés, and the Roman Theatre.",
+          "Planning advice: Do not assume Trieste is the same as Venice—plan additional transportation and accommodation separately if visiting Venice before sailing."
+        ]
+      }
+    ]
+  },
+  "bestPorts": {
+    "title": "Best Princess Mediterranean Cruise Ports",
+    "categories": [
+      {
+        "name": "Barcelona & Livorno (Florence/Pisa)",
+        "highlights": [
+          "Barcelona, Spain: Explore Gaudí's architecture, local markets, food culture, Gothic Quarter and Sagrada Família.",
+          "Florence & Pisa (Livorno), Italy: Access Florence's Renaissance art (Florence Cathedral, Uffizi Gallery, Accademia Gallery, Ponte Vecchio, Piazza della Signoria) and Pisa's Leaning Tower and Piazza dei Miracoli.",
+          "Important: Florence is not immediately beside Livorno—plan the journey carefully and allow time for the return transfer."
+        ]
+      },
+      {
+        "name": "Rome & Naples",
+        "highlights": [
+          "Rome (Civitavecchia), Italy: Prioritize the Colosseum, Vatican Museums, St. Peter's Basilica or a guided tour of ancient Rome. A full-day plan is often more practical due to port distance.",
+          "Naples, Italy: Gateway to Pompeii archaeological site, Mount Vesuvius, Capri, the Amalfi Coast, and Naples' historic center and cuisine.",
+          "Choose excursions carefully—Capri, Pompeii and the Amalfi Coast require separate time commitments."
+        ]
+      },
+      {
+        "name": "Santorini & Mykonos",
+        "highlights": [
+          "Santorini, Greece: Volcanic caldera, Oia village, Fira, caldera viewpoints, local food and beaches. Check tender operations and steep routes between the waterfront and higher villages.",
+          "Mykonos, Greece: Mykonos Town, famous windmills, Little Venice, local beaches and Delos archaeological island. Some Princess sailings offer extended port time."
+        ]
+      },
+      {
+        "name": "Athens & Kusadasi (Ephesus)",
+        "highlights": [
+          "Athens (Piraeus), Greece: Acropolis, Parthenon, Acropolis Museum and Plaka district—allow transfer time from Piraeus port.",
+          "Kusadasi, Turkey: Popular gateway to Ephesus and its Library of Celsus; a guided visit helps explain the ancient history and structures. Check walking distances before booking."
+        ]
+      },
+      {
+        "name": "Kotor & Istanbul",
+        "highlights": [
+          "Kotor, Montenegro: Dramatic Bay of Kotor scenery, historic old town, medieval streets and mountain surroundings—ideal for a walking tour or bay viewpoint.",
+          "Istanbul, Turkey: European and Asian influences with Hagia Sophia, Blue Mosque, Topkapi Palace, Grand Bazaar, Basilica Cistern and Bosphorus waterfront."
+        ]
+      }
+    ]
+  },
+  "itineraryExamples": {
+    "westernTable": {
+      "title": "Western Mediterranean — 7 Days",
+      "headers": ["Day", " Destination"],
+      "rows": [
+        ["1", "Barcelona, Spain"],
+        ["2", "Marseille, France"],
+        ["3", "Genoa, Italy"],
+        ["4", "Livorno, Italy — Florence or Pisa"],
+        ["5", "Civitavecchia, Italy — Rome"],
+        ["6", "Naples, Italy"],
+        ["7", "Return or onward sailing, depending on itinerary"]
+      ]
+    },
+    "easternTable": {
+      "title": "Eastern Mediterranean — 7 Days",
+      "headers": ["Day", " Destination"],
+      "rows": [
+        ["1", "Athens (Piraeus), Greece"],
+        ["2", "Santorini, Greece"],
+        ["3", "Mykonos, Greece"],
+        ["4", "Kusadasi, Turkey"],
+        ["5", "Kotor, Montenegro"],
+        ["6", "Corfu, Greece"],
+        ["7", "Return or onward sailing, depending on itinerary"]
+      ]
+    }
+  },
+  "seasonsZigZag": {
+    "title": "Best Time to Take a Princess Mediterranean Cruise",
+    "subtitle": "The main Mediterranean season runs from spring through late autumn. Choose your month based on preferred weather, sightseeing pace and crowd tolerance.",
+    "items": [
+      {
+        "eyebrow": "APRIL & MAY",
+        "title": "Spring: Milder Sightseeing & Lighter Crowds",
+        "description": "Milder temperatures than peak summer, attractive conditions for walking tours, spring landscapes, potentially fewer visitors at major attractions, and wider sightseeing options than winter (some seasonal beach excursions may operate differently early on)."
+      },
+      {
+        "eyebrow": "JUNE, JULY & AUGUST",
+        "title": "Summer: Warm Weather & Peak Atmosphere",
+        "description": "Warm weather, longer daylight hours, more beach activities, a lively coastal atmosphere and practical scheduling for school holidays—expect higher temperatures, larger crowds and potentially higher travel costs."
+      },
+      {
+        "eyebrow": "SEPTEMBER & OCTOBER",
+        "title": "Autumn: Balanced Warmth & Relaxed Pace",
+        "description": "Comfortable walking-tour weather, a more relaxed post-summer atmosphere, food and cultural experiences, and warm conditions in Eastern Mediterranean ports (some attractions reduce schedules later in autumn)."
+      }
+    ],
+    "monthTable": {
+      "title": "Which Month Should You Choose?",
+      "headers": ["Travel Preference", "Months to Consider"],
+      "rows": [
+        ["Comfortable sightseeing", "April, May, September, October"],
+        ["Beach-focused travel", "June, July, August"],
+        ["Peak summer atmosphere", "July and August"],
+        ["Potentially lighter crowds", "April, May and October"],
+        ["Greek islands in warmer weather", "May through October, depending on itinerary"]
+      ]
+    }
+  },
+  "voyageLengths": [
+    {
+      "badge": "5–7 DAYS",
+      "title": "Short Regional Voyages",
+      "description": "Suitable for limited vacation time or focusing on one Mediterranean region. Visits several major ports with a brisk schedule."
+    },
+    {
+      "badge": "8–14 DAYS",
+      "title": "Balanced 1–2 Week Cruises",
+      "description": "Provides time to explore several countries, enjoy additional sea days and visit more than one Mediterranean subregion."
+    },
+    {
+      "badge": "15+ DAYS",
+      "title": "Extended European Journeys",
+      "description": "Extensive exploration across Western and Eastern Mediterranean regions, experiencing multiple cultures in depth."
+    },
+    {
+      "badge": "BACK-TO-BACK",
+      "title": "Combining Two Itineraries",
+      "description": "Confirm whether the same ship operates both segments, if your cabin can be retained, turnaround arrangements and combined fare value."
+    }
+  ],
+  "excursionsThreeCol": {
+    "title": "Princess Mediterranean Shore Excursions: What Should You Book?",
+    "subtitle": "Choose between guided historical context, regional culinary experiences and scenic coastal excursions—or independent exploration near port.",
+    "items": [
+      {
+        "category": "ARCHAEOLOGY & LANDMARKS",
+        "title": "History and Archaeology",
+        "description": "Guided experiences at the Colosseum and Roman Forum in Rome, Pompeii near Naples, the Acropolis in Athens, Ephesus near Kusadasi, and historic centers in Dubrovnik and Kotor."
+      },
+      {
+        "category": "LOCAL CONNECTIONS",
+        "title": "Food and Wine Experiences",
+        "description": "Italian food tours, Greek cooking demonstrations, local market visits, olive oil experiences in Provence, regional tastings, vineyard visits and Princess Local Connections hosts."
+      },
+      {
+        "category": "COASTLINES & ISLANDS",
+        "title": "Scenic and Coastal Experiences",
+        "description": "Amalfi Coast excursions, Santorini viewpoints, Mykonos beaches, Bay of Kotor sightseeing, Mediterranean island tours and coastal boat trips."
+      }
+    ],
+    "comparisonTable": {
+      "title": "Independent Exploration vs. Organized Excursions",
+      "headers": ["Consideration", "Organized Excursion", "Independent Exploration"],
+      "rows": [
+        ["Planning", "Usually arranged in advance", "Requires personal research"],
+        ["Transportation", "Often included", "Must be organized separately"],
+        ["Local knowledge", "Guide may provide context", "Depends on your preparation"],
+        ["Flexibility", "Follows a planned schedule", "Greater freedom"],
+        ["Return arrangements", "Follow the excursion instructions", "You manage your return to port"],
+        ["Best suited to", "Complex or distant attractions", "Nearby attractions and confident travelers"]
+      ]
+    },
+    "bufferNote": "When exploring independently, always allow a generous buffer before the ship's all-aboard time—the ship will not necessarily wait for guests delayed on independent sightseeing."
+  },
+  "portAndShipEditorial": {
+    "title": " Mediterranean Port Logistics & Choosing Your Princess Ship",
+    "subtitle": "Understanding port-to-city distances, tender ports, ship size and stateroom selection helps you get the most out of every Mediterranean port day.",
+    "features": [
+      {
+        "title": "Check Port-to-City Distances",
+        "description": "Civitavecchia serves Rome (~80 km), Livorno accesses Florence/Pisa, Piraeus serves Athens, Kusadasi accesses Ephesus and Naples connects to Pompeii, Capri and the Amalfi Coast."
+      },
+      {
+        "title": "Check Tender Ports & Port Times",
+        "description": "Ports like Santorini may use tender boats affected by weather and sea conditions. Review exact arrival/departure times, overnight stays and late departures."
+      },
+      {
+        "title": "Book Popular Attractions Early",
+        "description": "Timed-entry tickets for the Colosseum, Vatican Museums, Acropolis and Uffizi Gallery sell out—arrange essential visits well in advance."
+      },
+      {
+        "title": "Ship Size & Onboard Experience",
+        "description": "Larger ships offer wider dining, entertainment and public spaces; smaller vessels offer a more intimate atmosphere. Check seasonal deployment before booking."
+      },
+      {
+        "title": "Stateroom Choice",
+        "description": "An Interior cabin suits travelers spending most days ashore, while a Balcony adds private outdoor space for scenic coastal sailings."
+      }
+    ]
+  },
+  "inclusionsVsExtras": {
+    "title": " What Is Included on a Princess Mediterranean Cruise?",
+    "subtitle": "Princess Plus and Princess Premier may bundle extra benefits—always verify inclusions for your booking and remember flights, hotels and private transfers are separate.",
+    "includedTitle": "Generally Included in Standard Fare",
+    "extrasTitle": "Additional Costs to Budget For",
+    "included": [
+      {
+        "title": "Booked Stateroom",
+        "description": "Your chosen accommodation category for the full voyage."
+      },
+      {
+        "title": "Main Dining, Buffet & Casual Dining",
+        "description": "Main dining room meals, buffet dining and selected casual dining venues."
+      },
+      {
+        "title": "Main Onboard Entertainment",
+        "description": "Theater shows, live music and main evening entertainment."
+      },
+      {
+        "title": "Pools, Public Facilities & Activities",
+        "description": "Access to pools, public ship spaces and selected onboard activities."
+      }
+    ],
+    "extras": [
+      {
+        "title": "Specialty Restaurants & Premium Beverages",
+        "description": "Cover charges for specialty dining and premium drinks unless covered by a package."
+      },
+      {
+        "title": "Wi-Fi & Crew Appreciation",
+        "description": "MedallionNet Wi-Fi and daily gratuities/Crew Appreciation depending on fare or package."
+      },
+      {
+        "title": "Shore Excursions & Spa Services",
+        "description": "Organized port tours, Lotus Spa treatments, shopping and selected onboard purchases."
+      },
+      {
+        "title": "Flights, Pre-Cruise Hotels & Transfers",
+        "description": "Airfare, pre/post-cruise hotels and private port transfers are not automatically included."
+      }
+    ]
+  },
+  "planningSteps": {
+    "title": "How to Plan Your Princess Mediterranean Cruise",
+    "subtitle": "8 PRACTICAL STEPS BEFORE EMBARKATION",
+    "steps": [
+      {
+        "title": "Step 1: Choose Your Region",
+        "description": "Decide whether Western, Eastern or a combined Mediterranean itinerary matches your interests."
+      },
+      {
+        "title": "Step 2: Select Your Departure Port",
+        "description": "Compare Barcelona, Rome (Civitavecchia), Athens (Piraeus) and Trieste for flights and sightseeing."
+      },
+      {
+        "title": "Step 3: Choose Voyage Length",
+        "description": "Match your vacation time to a 5–7 day regional cruise, 8–14 day sailing or 15+ day journey."
+      },
+      {
+        "title": "Step 4: Compare Ships & Staterooms",
+        "description": "Review the actual ship, cabin category, onboard facilities and total cruise fare."
+      },
+      {
+        "title": "Step 5: Plan Flights & Pre-Cruise Hotel",
+        "description": "Arrive at least one day before embarkation (or earlier for long-haul flights) as a travel buffer."
+      },
+      {
+        "title": "Step 6: Prioritize Shore Excursions",
+        "description": "Book key guided tours and advance tickets early without overbooking every single port."
+      },
+      {
+        "title": "Step 7: Check Travel Documents",
+        "description": "Verify passport validity, visas, entry rules and transit requirements for every country visited."
+      },
+      {
+        "title": "Step 8: Prepare for Local Conditions",
+        "description": "Pack comfortable walking shoes, sun protection, light layers and attire suitable for religious sites."
+      }
+    ]
+  },
+  "worthItPillars": {
+    "title": "Is a Princess Mediterranean Cruise Worth It?",
+    "subtitle": "An excellent way to experience multiple European destinations in one trip—compare the full cost including flights, hotels, transfers, excursions and onboard extras.",
+    "pillars": [
+      {
+        "title": "Cities, Islands & Ancient Sites",
+        "description": "Combine historic cities, archaeological landmarks, Greek island scenery, Italian food and Spanish/French coastal destinations."
+      },
+      {
+        "title": "Comfort Between Ports",
+        "description": "Enjoy comfortable accommodation between port visits with both organized excursions and independent exploration."
+      },
+      {
+        "title": "Compare Total Value",
+        "description": "Best value comes from comparing full trip costs—shorter cruises introduce a region while longer voyages cover Europe in depth."
+      }
+    ]
+  },
+  "angelaBio": {
+    "name": "Angela Hughes",
+    "title": "CEO & Luxury Travel Advisor | 40+ Years Experience | 121+ Countries",
+    "bio": "At Trips & Ships Luxury Travel, Angela Hughes and our travel advisors help compare Princess Mediterranean itineraries, ships, departure ports and stateroom options to create a journey that reflects your interests and preferred pace.",
+    "quote": "A great Mediterranean cruise balances iconic cities, realistic port transfer times and unhurried days ashore—without changing hotels every few nights.",
+    "quoteSubtitle": "Angela Hughes, CEO of Trips & Ships Luxury Travel",
+    "ctaText": "Discuss Your Mediterranean Cruise",
+    "ctaLink": "/contact"
+  },
+  "faqs": [
+    {
+      "question": "Does Princess Cruises offer Mediterranean cruises?",
+      "answer": "Yes. Princess offers Mediterranean itineraries for multiple seasons, including 2026, 2027 and 2028 sailings. Routes and departure ports vary by ship and sailing date."
+    },
+    {
+      "question": "What countries can you visit on a Princess Mediterranean cruise?",
+      "answer": "Depending on the itinerary, destinations can include Spain, France, Italy, Greece, Turkey, Croatia and Montenegro. The countries visited depend on the specific voyage."
+    },
+    {
+      "question": "What are the main Princess Mediterranean departure ports?",
+      "answer": "Popular departure gateways include Barcelona, Rome (Civitavecchia), Athens (Piraeus) and Trieste. The available departure ports depend on the sailing schedule."
+    },
+    {
+      "question": "What is the difference between Western and Eastern Mediterranean cruises?",
+      "answer": "Western Mediterranean cruises commonly visit Spain, France and Italy. Eastern Mediterranean cruises focus more on Greece, Turkey and Adriatic destinations such as Croatia and Montenegro. Some longer voyages combine both regions."
+    },
+    {
+      "question": "What is the best month for a Princess Mediterranean cruise?",
+      "answer": "April, May, September and October can be attractive for sightseeing and potentially lighter crowds. June through August generally offers warmer weather and a busier summer atmosphere. Conditions vary by destination."
+    },
+    {
+      "question": "How many days should I spend on a Mediterranean cruise?",
+      "answer": "A 7-day cruise can introduce you to one Mediterranean region. A 10–14-day itinerary can offer more destination variety, while longer voyages may combine Western and Eastern Mediterranean ports."
+    },
+    {
+      "question": "Is Barcelona a good starting point for a Mediterranean cruise?",
+      "answer": "Yes. Barcelona is a major Mediterranean cruise gateway with access to international flights, city attractions and Western Mediterranean itineraries. Arriving before embarkation gives you time to explore and reduces travel-day pressure."
+    },
+    {
+      "question": "Is Civitavecchia the same as Rome?",
+      "answer": "No. Civitavecchia is the cruise port serving Rome, located approximately 80 km from the city center. Travelers should plan transportation between the port and Rome."
+    },
+    {
+      "question": "Does Princess Cruises visit Santorini?",
+      "answer": "Yes. Santorini appears on selected Princess Greek Isles and Eastern Mediterranean itineraries. Port calls, tender arrangements and time ashore vary by sailing."
+    },
+    {
+      "question": "Can I visit Florence from a Princess cruise?",
+      "answer": "Yes. Princess itineraries calling at Livorno can provide access to Florence and Pisa. These destinations require transportation from the port, so plan the excursion and return journey carefully."
+    },
+    {
+      "question": "Are Princess Mediterranean shore excursions included?",
+      "answer": "Not generally in the standard cruise fare. Shore excursions are normally an additional purchase unless a specific eligible package or promotion provides a credit or benefit."
+    },
+    {
+      "question": "What should I pack for a Princess Mediterranean cruise?",
+      "answer": "Pack comfortable walking shoes, breathable clothing, sun protection, a light layer for cooler evenings and suitable attire for religious sites. Check the expected weather and excursion requirements for your itinerary."
+    },
+    {
+      "question": "Should I book a hotel before my Mediterranean cruise?",
+      "answer": "Arriving at least one day before embarkation is a sensible approach, particularly when traveling internationally. It provides a buffer for flight delays and time to explore your departure city."
+    },
+    {
+      "question": "Can I combine Western and Eastern Mediterranean itineraries?",
+      "answer": "Some Princess voyages and consecutive sailings can combine destinations from both regions. Check the available schedule, ship, cabin arrangements and total fare before booking."
+    },
+    {
+      "question": "Does Princess Cruises offer overnight stays in Mediterranean ports?",
+      "answer": "Selected itineraries may include late-night departures or overnight stays. These vary by voyage, so review the individual itinerary for the exact port schedule."
+    }
+  ],
+  "finalCta": {
+    "title": "Ready to Explore the Mediterranean?",
+    "description": "Contact Trips & Ships to discuss Princess Mediterranean itineraries, ships, departure ports and stateroom options.",
+    "buttonText": "Contact Trips & Ships",
+    "buttonLink": "/contact"
+  }
+}

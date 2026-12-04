@@ -1975,6 +1975,46 @@ const Navbar = () => {
                 Princess Cruises Accessibility &amp; Special Needs
               </NavLink>
 
+              <NavLink
+                to="/princess-cruises/solo-travelers"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises for Solo Travelers
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/mediterranean"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises Mediterranean Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/caribbean"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises Caribbean Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/world-cruises"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess World Cruises Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/captains-circle"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Captain&apos;s Circle Loyalty Program
+              </NavLink>
+
 
             </div>
           </div>
@@ -3907,6 +3947,46 @@ const Navbar = () => {
                 onClick={toggleMenu}
               >
                 Princess Cruises Accessibility &amp; Special Needs
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/solo-travelers"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises for Solo Travelers
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/mediterranean"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises Mediterranean Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/caribbean"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Cruises Caribbean Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/world-cruises"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess World Cruises Guide
+              </NavLink>
+
+              <NavLink
+                to="/princess-cruises/captains-circle"
+                className="nav-dropdown-single"
+                onClick={toggleMenu}
+              >
+                Princess Captain&apos;s Circle Loyalty Program
               </NavLink>
 
             <span className="mobile-dropdown-divider"></span>

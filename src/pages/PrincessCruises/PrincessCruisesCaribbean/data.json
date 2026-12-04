@@ -1,0 +1,506 @@
+{
+  "seo": {
+    "title": "Princess Caribbean Cruises: Ships, Ports and Routes",
+    "metaTitle": "Princess Caribbean Cruises: Ships, Ports and Routes",
+    "metaDescription": "Explore Princess Caribbean cruises, including ships, Eastern, Western and Southern itineraries, departure ports, private islands and planning tips.",
+    "keywords": "Princess Caribbean cruises, Princess Cruises Caribbean itineraries, Eastern Caribbean Princess, Western Caribbean Princess, Southern Caribbean Princess, Princess Cays, Celebration Key",
+    "canonicalUrl": "https://www.tripsandships.com/princess-cruises/caribbean",
+    "ogTitle": "Princess Caribbean Cruises: Ships, Ports and Routes",
+    "ogDescription": "Explore Princess Caribbean cruises, including ships, Eastern, Western and Southern itineraries, departure ports, private islands and planning tips."
+  },
+  "hero": {
+    "badge": "Princess Cruises · Caribbean Guide",
+    "title": "Princess Caribbean Cruises",
+    "subtitle": "Ships, Departure Ports and Itineraries",
+    "primaryCtaText": "Explore Caribbean Regions",
+    "primaryCtaLink": "#caribbean-regions",
+    "secondaryCtaText": "Contact Cruise Specialist",
+    "secondaryCtaLink": "/contact",
+    "watermarkText": "CARIBBEAN"
+  },
+  "introSection": {
+    "heading": "Explore Tropical Islands & Coastal Cultures",
+    "p1": "A Caribbean cruise with Princess Cruises offers a chance to explore tropical islands, historic waterfront towns, beautiful beaches and vibrant local cultures in one vacation. From the turquoise waters of the Eastern Caribbean to the ancient ruins and rainforests of the Western Caribbean, each region offers a different experience.",
+    "p2": "Princess operates Caribbean itineraries throughout the year, with a selection of ships, departure ports and voyage lengths. Depending on your sailing, you may visit destinations such as St. Thomas, St. Maarten, Aruba, Curaçao, Cozumel, Roatán, Grand Turk and the Bahamas.",
+    "p3": "Choosing the right itinerary involves more than selecting an island. You should also compare the departure port, ship, number of sea days, time in port and the experiences you want to enjoy.",
+    "p4": "This guide explores Princess Caribbean cruise regions, popular ships, departure ports, itineraries, private-island experiences and practical planning tips."
+  },
+  "whyChooseCaribbean": {
+    "title": "Why Choose a Princess Caribbean Cruise?",
+    "subtitle": "The Caribbean is one of Princess Cruises' major destination regions, offering Eastern, Western and Southern Caribbean cruises, Bahamas sailings and shorter getaways year-round.",
+    "features": [
+      {
+        "title": "Beautiful Beaches",
+        "description": "Enjoy white-sand beaches, clear water and tropical coastlines."
+      },
+      {
+        "title": "Island Cultures",
+        "description": "Discover the distinct traditions, music, cuisine and architecture of individual islands."
+      },
+      {
+        "title": "Water Activities",
+        "description": "Try snorkeling, diving, kayaking and sailing excursions."
+      },
+      {
+        "title": "Nature and Wildlife",
+        "description": "Explore rainforests, waterfalls, coral reefs and marine habitats."
+      },
+      {
+        "title": "Historic Destinations",
+        "description": "Visit colonial towns, forts, archaeological sites and cultural landmarks."
+      },
+      {
+        "title": "Flexible Itineraries",
+        "description": "Choose shorter island getaways or longer voyages covering multiple Caribbean regions."
+      }
+    ]
+  },
+  "regionsTabbed": {
+    "title": "Eastern vs. Western vs. Southern Caribbean: Which Should You Choose?",
+    "categories": [
+      {
+        "name": "Eastern Caribbean",
+        "highlights": [
+          "Popular ports: St. Thomas (U.S. Virgin Islands), St. Maarten, San Juan (Puerto Rico), Tortola (BVI), Antigua, St. Kitts, St. Lucia.",
+          "Offers beaches, historic towns, scenic viewpoints, shopping and water-based excursions.",
+          "Choose if you want classic Caribbean beaches, island-hopping between destinations, historic waterfront towns, snorkeling and sailing.",
+          "Available in a variety of lengths, including shorter voyages and longer island journeys."
+        ]
+      },
+      {
+        "name": "Western Caribbean",
+        "highlights": [
+          "Popular ports: Cozumel (Mexico), Costa Maya (Mexico), Roatán (Honduras), Belize City (Belize), Grand Cayman (Cayman Islands), Falmouth (Jamaica).",
+          "Attractive for Mayan history, tropical landscapes, reef experiences and adventure excursions.",
+          "Choose if you want ancient Mayan archaeological sites, snorkeling and diving, rainforest and wildlife experiences, and beach resorts."
+        ]
+      },
+      {
+        "name": "Southern Caribbean",
+        "highlights": [
+          "Popular ports: Aruba, Curaçao, Bonaire, Barbados, Grenada, St. Lucia, Dominica, Martinique, St. Vincent.",
+          "Known for distinctive island cultures, colorful architecture, beaches, coral reefs and outdoor experiences.",
+          "Choose if you want more island variety, the ABC islands (Aruba, Bonaire, Curaçao), diving, and longer voyages with several island stops."
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Caribbean Region Comparison",
+      "headers": ["Consideration", "Eastern Caribbean", "Western Caribbean", "Southern Caribbean"],
+      "rows": [
+        ["Main destinations", "St. Thomas, St. Maarten, Antigua, San Juan", "Cozumel, Belize, Roatán, Costa Maya", "Aruba, Curaçao, Bonaire, Barbados"],
+        ["Main experiences", "Beaches, island culture, sailing", "Mayan history, reefs, rainforest", "Beaches, diving, island culture"],
+        ["Best suited to", "Classic island-hopping", "Adventure and cultural exploration", "Extended island journeys"],
+        ["Typical highlights", "Historic towns and tropical beaches", "Archaeological sites and nature", "ABC islands and southern island scenery"]
+      ]
+    }
+  },
+  "departurePorts": {
+    "title": "Princess Caribbean Cruise Departure Ports",
+    "intro": "Your departure port influences flight arrangements, hotel requirements, transportation costs and vacation length. Princess offers Caribbean departures from North American and Caribbean gateways depending on season and itinerary.",
+    "items": [
+      {
+        "title": "Fort Lauderdale, Florida",
+        "paragraphs": [
+          "One of Princess's important Caribbean gateways providing access to Eastern, Western and Southern Caribbean itineraries.",
+          "Explore Fort Lauderdale Beach, Las Olas Boulevard, Riverwalk, Bonnet House Museum and Gardens, and waterfront restaurants.",
+          "Why choose Fort Lauderdale? Convenient access to South Florida airports, broad Caribbean itineraries, and practical for a pre-cruise stay."
+        ]
+      },
+      {
+        "title": "Miami, Florida",
+        "paragraphs": [
+          "Another major South Florida cruise gateway well suited to travelers combining a cruise with a city stay.",
+          "Explore South Beach, Little Havana, Wynwood, Bayside Marketplace, and Miami's waterfront and dining districts.",
+          "Why choose Miami? Convenient starting point for selected Caribbean voyages and South Florida experiences before embarkation."
+        ]
+      },
+      {
+        "title": "Port Canaveral, Florida",
+        "paragraphs": [
+          "Provides access to Caribbean sailings from Florida's Space Coast—convenient for combining a cruise with Orlando.",
+          "Nearby attractions: Kennedy Space Center, Cocoa Beach, Port Canaveral waterfront, and Orlando theme parks.",
+          "Why choose Port Canaveral? Works well for families planning a wider Florida vacation—account for transportation between Orlando, the airport, hotels and the cruise terminal."
+        ]
+      },
+      {
+        "title": "San Juan, Puerto Rico & Seasonal Gateways",
+        "paragraphs": [
+          "San Juan is ideal for Southern Caribbean routes—explore Old San Juan, El Morro, San Cristóbal Fort, colorful historic streets and local restaurants.",
+          "Other Seasonal Departure Options: Galveston, Texas and New York feature in published deployment materials for selected sailings—always confirm your specific departure port before booking flights."
+        ]
+      }
+    ],
+    "comparisonTable": {
+      "title": "Departure Port Comparison",
+      "headers": ["Departure Port", "Main Advantage", "Planning Consideration"],
+      "rows": [
+        ["Fort Lauderdale", "Broad Caribbean itinerary choices", "Plan airport and hotel transfers"],
+        ["Miami", "City attractions and cruise access", "Allow time for local traffic"],
+        ["Port Canaveral", "Florida Space Coast and Orlando access", "Transportation from Orlando"],
+        ["San Juan", "Convenient access to southern island routes", "Check international flight and entry arrangements"],
+        ["Galveston", "Selected seasonal Caribbean departures", "Allow transfer time from Houston"],
+        ["New York", "Selected longer Caribbean voyages", "Consider additional sea days and travel time"]
+      ]
+    }
+  },
+  "shipsShowcase": {
+    "title": "Best Princess Caribbean Cruise Ships",
+    "subtitle": "For the 2026–2027 Caribbean season, Princess highlights 11 ships: Caribbean, Coral, Crown, Enchanted, Majestic, Regal, Ruby, Sapphire, Sky, Star and Sun Princess. Choose the itinerary first, then compare the ships operating it.",
+    "items": [
+      {
+        "eyebrow": "SPHERE-CLASS FLEET",
+        "title": "Sun Princess & Star Princess",
+        "description": "Sister ships in Princess's Sphere-class fleet offering a contemporary onboard experience, newer ship design, varied dining and entertainment, and broad onboard spaces."
+      },
+      {
+        "eyebrow": "ROYAL-CLASS OPTIONS",
+        "title": "Sky Princess & Regal Princess",
+        "description": "Sky Princess and Regal Princess offer multiple dining venues, entertainment spaces and public areas for travelers seeking a larger ship experience between port visits."
+      },
+      {
+        "eyebrow": "ESTABLISHED & SEASONAL FLEET",
+        "title": "Caribbean Princess & Other Ships",
+        "description": "Caribbean Princess operates a range of voyage lengths and island combinations, alongside Coral, Crown, Enchanted, Majestic, Ruby and Sapphire Princess in seasonal Caribbean schedules."
+      }
+    ]
+  },
+  "popularPorts": {
+    "title": "Popular Princess Caribbean Cruise Ports",
+    "categories": [
+      {
+        "name": "St. Thomas & St. Maarten",
+        "highlights": [
+          "St. Thomas, U.S. Virgin Islands: Magens Bay, Charlotte Amalie, Coral World Ocean Park, snorkeling excursions and island sightseeing tours.",
+          "St. Maarten (Dutch Sint Maarten & French Saint-Martin): Philipsburg, Maho Beach, Orient Bay, local food experiences and island sightseeing tours."
+        ]
+      },
+      {
+        "name": "San Juan & Grand Turk",
+        "highlights": [
+          "San Juan, Puerto Rico: Old San Juan, El Morro, San Cristóbal Fort, historic streets and plazas, local cuisine and cultural walking tours.",
+          "Grand Turk, Turks and Caicos: Clear water, cruise center beach access, beach relaxation, snorkeling, diving, historic island sightseeing and local culture."
+        ]
+      },
+      {
+        "name": "Cozumel, Roatán & Belize",
+        "highlights": [
+          "Cozumel, Mexico: Reef snorkeling, scuba diving, beach clubs, island sightseeing and Yucatán Mayan archaeological excursions.",
+          "Roatán, Honduras: Coral reefs, snorkeling, scuba diving, beach visits, wildlife experiences and island tours.",
+          "Belize City, Belize: Mayan archaeological sites, cave experiences, rainforest adventures, wildlife tours and marine excursions (ships may use tender boats)."
+        ]
+      },
+      {
+        "name": "Aruba, Curaçao & Barbados",
+        "highlights": [
+          "Aruba: Eagle Beach, Palm Beach, Oranjestad, Arikok National Park, snorkeling and sailing.",
+          "Curaçao: Willemstad, Queen Emma Bridge, Handelskade's colorful waterfront, local beaches, snorkeling and historic neighborhoods.",
+          "Barbados: Bridgetown, Carlisle Bay, Harrison's Cave, historic plantation properties and coastal sightseeing."
+        ]
+      }
+    ]
+  },
+  "privateIslands": {
+    "title": "Princess Caribbean Private Island Experiences",
+    "subtitle": "RELAX, SWIM AND ENJOY EXCLUSIVE BEACH DAYS WITHOUT ARRANGING INDEPENDENT ISLAND TOURS",
+    "items": [
+      {
+        "badge": "ELEUTHERA, BAHAMAS",
+        "title": "Princess Cays (Tender Port)",
+        "description": "Princess's private resort destination on Eleuthera featuring beach relaxation, swimming, snorkeling, water activities, beachside dining and excursions (transported via tender boats)."
+      },
+      {
+        "badge": "GRAND BAHAMA",
+        "title": "Celebration Key",
+        "description": "Carnival Corporation's private destination in Grand Bahama featured in selected Caribbean itineraries—exact experience, facilities and availability depend on your sailing."
+      },
+      {
+        "badge": "BAHAMAS DESTINATION",
+        "title": "RelaxAway, Half Moon Cay",
+        "description": "Referenced in Princess's Caribbean destination materials—confirm the exact port call and shore arrangements for your sailing."
+      },
+      {
+        "badge": "PLANNING TIP",
+        "title": "Review Inclusions & Activities",
+        "description": "Private-island stops are popular beach days—review excursion options, included facilities and separately priced activities before sailing."
+      }
+    ]
+  },
+  "itineraries": {
+    "easternTable": {
+      "title": "7-Day Eastern Caribbean Cruise",
+      "headers": ["Day", " Destination"],
+      "rows": [
+        ["1", "Fort Lauderdale, Florida"],
+        ["2", "Princess Cays, Bahamas"],
+        ["3", "At sea"],
+        ["4", "St. Thomas, U.S. Virgin Islands"],
+        ["5", "St. Maarten"],
+        ["6", "At sea"],
+        ["7", "Return to Fort Lauderdale"]
+      ]
+    },
+    "westernTable": {
+      "title": "7-Day Western Caribbean Cruise",
+      "headers": ["Day", " Destination"],
+      "rows": [
+        ["1", "Fort Lauderdale, Florida"],
+        ["2", "At sea"],
+        ["3", "Cozumel, Mexico"],
+        ["4", "Roatán, Honduras"],
+        ["5", "Belize or Costa Maya, depending on sailing"],
+        ["6", "At sea"],
+        ["7", "Return to departure port"]
+      ]
+    }
+  },
+  "seasons": {
+    "title": "Best Time to Take a Princess Caribbean Cruise",
+    "subtitle": "Princess sails the Caribbean year-round. Note that the Atlantic hurricane season runs from June 1 through November 30—itineraries may adjust when safety or weather requires.",
+    "items": [
+      {
+        "category": "DEC – FEB",
+        "title": "Winter: Popular Winter-Sun Season",
+        "description": "Warm temperatures, beach and water activities, holiday and winter-break travel options, and wide island itinerary choice (busy around Christmas and New Year)."
+      },
+      {
+        "category": "MAR – MAY",
+        "title": "Spring: Warm Weather & Snorkeling",
+        "description": "Warm weather, great beach and snorkeling conditions, and Eastern, Western and Southern itineraries (compare dates around busy spring-break periods)."
+      },
+      {
+        "category": "JUN – AUG",
+        "title": "Summer: School-Holiday & Family Travel",
+        "description": "Warm water, beach experiences and family activities; falls within the Atlantic hurricane season where tropical weather can affect routes and port calls."
+      },
+      {
+        "category": "SEP – NOV",
+        "title": "Autumn: Value & Hurricane-Season Flexibility",
+        "description": "Offers different pricing and itinerary opportunities during the more active hurricane-season window—review cruise line policies, travel insurance and weather guidance."
+      }
+    ],
+    "comparisonTable": {
+      "title": "Caribbean Cruise Season Comparison",
+      "headers": ["Season", "General Experience", "Planning Consideration"],
+      "rows": [
+        ["December–February", "Popular winter-sun season", "Holiday demand and pricing"],
+        ["March–May", "Warm weather and spring travel", "Spring-break crowds"],
+        ["June–August", "Summer and family travel", "Heat and tropical weather"],
+        ["September–November", "Seasonal itinerary choices", "Hurricane-season flexibility"]
+      ]
+    }
+  },
+  "lengthsAndExcursions": {
+    "title": "Cruise Lengths & Caribbean Shore Excursions",
+    "subtitle": "Choose from 3–5 day getaways, 6–8 day single-region sailings, 9–14 day multi-island cruises, or 15+ day extended voyages—paired with water, nature or cultural excursions.",
+    "features": [
+      {
+        "title": "Voyage Lengths (3–5, 6–8, 9–14 & 15+ Days)",
+        "description": "3–5 days offer quick tropical getaways; 6–8 days explore one region; 9–14 days add island variety; 15+ days connect multiple Caribbean regions."
+      },
+      {
+        "title": "Beach & Water Activities",
+        "description": "Snorkeling, scuba diving, catamaran sailing, beach clubs, kayaking, paddleboarding and glass-bottom boats in Aruba, Curaçao, Cozumel, St. Thomas and Roatán."
+      },
+      {
+        "title": "Nature, Adventure, History & Culture",
+        "description": "Rainforest walks, waterfalls, jeep tours, caves and wildlife, plus Old San Juan walking tours, Mayan ruins, historic Bridgetown, Willemstad and local food markets."
+      },
+      {
+        "title": "Private or Small-Group Experiences",
+        "description": "A private guide or small-group excursion offers extra flexibility for families—compare cost and timing with Princess-organized excursions."
+      }
+    ],
+    "excursionTable": {
+      "title": "Organized Excursion vs. Independent Exploration",
+      "headers": ["Consideration", "Princess Excursion", "Independent Exploration"],
+      "rows": [
+        ["Transportation", "Usually arranged as part of the excursion", "Must be organized separately"],
+        ["Local guidance", "Guided experiences may be included", "Depends on your arrangements"],
+        ["Flexibility", "Follows a scheduled program", "Greater freedom"],
+        ["Return arrangements", "Follow excursion instructions", "You manage your return"],
+        ["Best suited to", "Longer journeys and complex activities", "Nearby beaches and familiar destinations"]
+      ]
+    },
+    "bufferNote": "When exploring independently, always allow sufficient time to return to the ship before the all-aboard deadline."
+  },
+  "inclusionsVsExtras": {
+    "title": "What Is Included on a Princess Caribbean Cruise?",
+    "subtitle": "Princess Plus and Princess Premier can bundle selected extras—always verify against your actual booking. Flights, hotels, private transfers and most shore excursions are separate.",
+    "includedTitle": "Generally Included in Standard Fare",
+    "extrasTitle": "Additional Expenses to Budget For",
+    "included": [
+      {
+        "title": "Booked Stateroom",
+        "description": "Your chosen cabin category for the entire Caribbean voyage."
+      },
+      {
+        "title": "Main Dining, Buffet & Casual Dining",
+        "description": "Main dining room meals, buffet dining and selected casual dining venues."
+      },
+      {
+        "title": "Main Onboard Entertainment",
+        "description": "Theater shows, live music and main evening entertainment."
+      },
+      {
+        "title": "Pools, Public Facilities & Activities",
+        "description": "Access to pools, deck spaces, public areas and selected onboard activities."
+      }
+    ],
+    "extras": [
+      {
+        "title": "Specialty Dining & Premium Beverages",
+        "description": "Specialty restaurant fees and premium drinks unless covered by an eligible package."
+      },
+      {
+        "title": "Wi-Fi & Crew Appreciation",
+        "description": "MedallionNet Wi-Fi and daily Crew Appreciation depending on fare or package."
+      },
+      {
+        "title": "Shore Excursions, Spa & Shopping",
+        "description": "Port excursions, spa treatments, retail shopping and selected onboard purchases."
+      },
+      {
+        "title": "Flights, Hotels & Transfers",
+        "description": "Airfare, pre/post-cruise hotels and private transfers are not included in standard fares."
+      }
+    ]
+  },
+  "planningSteps": {
+    "title": "How to Plan Your Princess Caribbean Cruise",
+    "subtitle": "8 PRACTICAL PLANNING STEPS",
+    "steps": [
+      {
+        "title": "Step 1: Choose Your Caribbean Region",
+        "description": "Decide whether Eastern, Western or Southern Caribbean destinations best match your interests."
+      },
+      {
+        "title": "Step 2: Select Your Departure Port",
+        "description": "Compare Fort Lauderdale, Miami, Port Canaveral, San Juan and seasonal gateways for flights and hotels."
+      },
+      {
+        "title": "Step 3: Choose Your Ship",
+        "description": "Review the actual ship operating your sailing—compare staterooms, dining, entertainment and facilities."
+      },
+      {
+        "title": "Step 4: Decide on Cruise Length",
+        "description": "Pick a 3–5 day getaway, 6–8 day week-long cruise or extended 9–15+ day voyage."
+      },
+      {
+        "title": "Step 5: Plan Shore Excursions",
+        "description": "Identify priority beach and adventure activities and book popular excursions early."
+      },
+      {
+        "title": "Step 6: Prepare for Tropical Weather",
+        "description": "Pack lightweight clothing, comfortable shoes, swimwear, sun protection and a light layer for A/C."
+      },
+      {
+        "title": "Step 7: Review Travel Documents",
+        "description": "Check passport validity, visas, transit rules and entry conditions for every port on your route."
+      },
+      {
+        "title": "Step 8: Arrive Before Embarkation",
+        "description": "Arrive at least one day before departure as a buffer for flight delays and pre-cruise relaxation."
+      }
+    ]
+  },
+  "worthItPillars": {
+    "title": "Is a Princess Caribbean Cruise Worth It?",
+    "subtitle": "An excellent choice for combining island exploration, beach relaxation and onboard comfort—choose Eastern for island-hopping, Western for history & adventure, or Southern for extended island variety.",
+    "pillars": [
+      {
+        "title": "Visit Multiple Islands in One Trip",
+        "description": "Combine white-sand beaches, cultural sightseeing, coral reefs and distinct island cuisines without changing hotels."
+      },
+      {
+        "title": "Flexible Lengths & Ships",
+        "description": "Choose between shorter getaways and longer multi-region voyages with full onboard dining and entertainment."
+      },
+      {
+        "title": "Tailored to Your Travel Style",
+        "description": "Eastern Caribbean for classic beaches, Western for Mayan ruins and reefs, or Southern for the ABC islands."
+      }
+    ]
+  },
+  "angelaBio": {
+    "name": "Angela Hughes",
+    "title": "CEO & Luxury Travel Advisor | 40+ Years Experience | 121+ Countries",
+    "bio": "At Trips & Ships Luxury Travel, Angela Hughes and our travel advisors help compare Princess ships, Caribbean routes, departure ports and stateroom options to find a voyage that fits your preferences.",
+    "quote": "Comparing the departure port, sea days and exact ship operating your Caribbean itinerary makes all the difference between a rushed trip and a truly relaxing island escape.",
+    "quoteSubtitle": "Angela Hughes, CEO of Trips & Ships Luxury Travel",
+    "ctaText": "Explore Caribbean Cruise Options",
+    "ctaLink": "/contact"
+  },
+  "faqs": [
+    {
+      "question": "Does Princess Cruises offer Caribbean cruises year-round?",
+      "answer": "Yes. Princess offers Caribbean cruises throughout the year. The ships, departure ports and itineraries vary by season."
+    },
+    {
+      "question": "What are the three main Princess Caribbean cruise regions?",
+      "answer": "The three main regions are Eastern Caribbean, Western Caribbean and Southern Caribbean. Princess also offers Bahamas itineraries, Caribbean getaways and selected longer voyages."
+    },
+    {
+      "question": "Which Princess ships sail the Caribbean?",
+      "answer": "The Caribbean fleet changes by season. Princess's published 2026–2027 deployment overview features Caribbean Princess, Coral Princess, Crown Princess, Enchanted Princess, Majestic Princess, Regal Princess, Ruby Princess, Sapphire Princess, Sky Princess, Star Princess and Sun Princess."
+    },
+    {
+      "question": "Where do Princess Caribbean cruises depart from?",
+      "answer": "Departure ports vary by season and itinerary. Published options include Fort Lauderdale, Miami, Port Canaveral and San Juan, with selected seasonal departures from other gateways such as Galveston and New York."
+    },
+    {
+      "question": "What is the best Princess Caribbean cruise for first-time cruisers?",
+      "answer": "A 6–8-day Eastern or Western Caribbean itinerary can be a useful introduction. Choose a route with destinations that interest you and a departure port that is convenient for your travel arrangements."
+    },
+    {
+      "question": "What is the difference between Eastern and Western Caribbean cruises?",
+      "answer": "Eastern Caribbean itineraries commonly visit destinations such as St. Thomas, St. Maarten and San Juan. Western Caribbean cruises often feature Cozumel, Belize, Roatán and Costa Maya. The main difference is the destinations and experiences offered."
+    },
+    {
+      "question": "Which Princess Caribbean cruise visits Aruba and Curaçao?",
+      "answer": "Selected Southern Caribbean itineraries visit Aruba and Curaçao, sometimes alongside Bonaire and other islands. Check the individual sailing schedule for the exact port combination."
+    },
+    {
+      "question": "Does Princess Cruises visit the Bahamas?",
+      "answer": "Yes. Selected Princess itineraries include Bahamas destinations such as Princess Cays and other scheduled island stops."
+    },
+    {
+      "question": "What is Princess Cays?",
+      "answer": "Princess Cays is Princess's private resort destination in the Bahamas on Eleuthera. Guests can enjoy beach time, swimming, snorkeling and selected water activities. Ships use tender boats to transport guests ashore."
+    },
+    {
+      "question": "Does Princess visit Celebration Key?",
+      "answer": "Celebration Key appears in Princess's published Caribbean destination information and selected itinerary schedules. Confirm its inclusion and the exact port arrangements for your sailing."
+    },
+    {
+      "question": "What is the best month for a Princess Caribbean cruise?",
+      "answer": "December through May is a popular period for Caribbean travel. Summer and autumn also offer sailings, but travelers should consider the Atlantic hurricane season, which runs from June through November."
+    },
+    {
+      "question": "Are Princess Caribbean shore excursions included?",
+      "answer": "Shore excursions are generally an additional purchase. Some eligible package benefits or promotions may provide credits, but check the terms of your specific booking."
+    },
+    {
+      "question": "How many days should I spend on a Princess Caribbean cruise?",
+      "answer": "A 6–8-day itinerary is a good introduction to one Caribbean region. Longer voyages of 9–14 days or more can provide greater island variety and may combine multiple regions."
+    },
+    {
+      "question": "Can I visit Mayan ruins on a Princess Caribbean cruise?",
+      "answer": "Yes. Selected Western Caribbean ports, including Cozumel, Costa Maya and Belize, provide access to archaeological sites and Mayan cultural experiences. Excursion travel times vary."
+    },
+    {
+      "question": "Should I book flights before or after my Caribbean cruise?",
+      "answer": "Plan flights with enough time before embarkation and after disembarkation. Arriving at least one day before departure is a sensible precaution, especially when traveling internationally."
+    },
+    {
+      "question": "Is a balcony cabin worth it on a Princess Caribbean cruise?",
+      "answer": "A Balcony cabin can be appealing if you enjoy private outdoor space and ocean views. However, compare the additional cost with an Interior or Oceanview cabin, particularly if you expect to spend most of your time ashore."
+    }
+  ],
+  "finalCta": {
+    "title": "Ready to Plan Your Caribbean Escape?",
+    "description": "Contact Trips & Ships to compare Princess ships, Caribbean routes, departure ports and stateroom options.",
+    "buttonText": "Contact Trips & Ships",
+    "buttonLink": "/contact"
+  }
+}
